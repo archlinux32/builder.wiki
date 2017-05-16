@@ -8,6 +8,7 @@ This is the initial brainstorming area of the archlinux32 project. For more deta
 
 ## TODOs
 * set up and test build master + build client(s)
+* get signatures of sources in github exportable
 * replace keys in archlinux-keyring with stronger (= more secret) ones
 * build separate packages for i486, i586, i686
 * improve website
