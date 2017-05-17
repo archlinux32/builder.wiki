@@ -10,5 +10,5 @@ This is the initial brainstorming area of the archlinux32 project. For more deta
 * set up and test build master + build client(s)
 * get signatures of sources in github exportable or publish source tarballs elsewhere
 * replace keys in archlinux-keyring with stronger (= more secret) ones
-* build separate packages for i486, i586, i686
+* build packages for i486 and i586, too
 * improve website
