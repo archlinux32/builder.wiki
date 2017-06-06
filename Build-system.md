@@ -55,8 +55,9 @@ Build the package in a clean chroot environment with a custom makefile.conf.
 
 ### return-assignment
 1. Create a lock file for build list.
-2. If error is reported, mark package as broken and proceed with step 6.
-3. Check if the git revision of the binary package is the same as on the build list. If it's different, then drop the package. Otherwise add binary packages to the proper staging repository.
+2. If error is reported, mark package as broken and proceed with step 7.
+3. Check if the git revision of the binary package is the same as on the build list. If it's different, then drop the package and proceed with step 7.
 4. Check package for sanity.
-5. Remove the package from the build list, and remove the corresponding package state file.
-6. Remove the lock file.
+5. Add binary packages to the proper staging repository.
+6. Remove the package from the build list, and remove the corresponding package state file.
+7. Remove the lock file.
