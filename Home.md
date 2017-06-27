@@ -12,3 +12,5 @@ This is the initial brainstorming area of the archlinux32 project. For more deta
 * replace keys in archlinux-keyring with stronger (= more secret) ones
 * build packages for i486 and i586, too
 * improve website
+* set up backups
+* set up automated tests
