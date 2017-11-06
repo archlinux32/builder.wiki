@@ -8,4 +8,4 @@ After [this change](https://lists.archlinux.org/pipermail/arch-releng/2017-Janua
 There are two branches: [master](https://github.com/archlinux32/archiso32/tree/master) (for i686 only) and [dual-boot](https://github.com/archlinux32/archiso32/tree/dual-boot) (for dual bootable images).
 Accordingly, there are two packages `archiso32` and `archiso-dual` hosted at [archlinuxewe](https://arch.eckner.net/archlinuxewe/os/x86_64/) for building the isos (as with the original scripts, they're meant to be run under x86_64).
 
-At some point, we might use bittorrent for the distribution of the iso, too.
+Dopsi creates torrents and magnet links from the isos and also hosts the tracker.
