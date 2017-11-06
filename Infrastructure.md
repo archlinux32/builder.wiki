@@ -2,7 +2,7 @@ The following infrastructure is needed to maintain this project successfully.
 
 ## Master build server
 This will hold the list of packages that needs to be packaged, and checks for new packages frequently. It must be always online, but not essentially build packages itself.
-[build master](https://archlinux32.org)
+[build master](https://buildmaster.archlinux32.org)
 
 ## Build machines
 These machines will build each packages in a clean chroot. This requires the most computing capacity, and requires to run Arch Linux, but not needed to be always online.
